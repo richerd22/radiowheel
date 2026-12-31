@@ -1,0 +1,14 @@
+/* readable text: 4.5 to 1 or better */
+@media(prefers-color-scheme:light){:root:not([data-theme="dark"]) .primary{background-color:#d13f18}}:root[data-theme="light"] .primary{background-color:#d13f18}
+@media(prefers-color-scheme:dark){:root:not([data-theme="light"]) .primary{background-color:#c25128}}:root[data-theme="dark"] .primary{background-color:#c25128}
+:root:root :is(.px-note,.px-note a){color:#807b87;opacity:1}
+@media(prefers-color-scheme:light){:root:not([data-theme="dark"]) .presets a.on .fq{color:#141414}}:root[data-theme="light"] .presets a.on .fq{color:#141414}
+@media(prefers-color-scheme:dark){:root:not([data-theme="light"]) .presets a.on .fq{color:#2e2e2e}}:root[data-theme="dark"] .presets a.on .fq{color:#2e2e2e}
+@media(prefers-color-scheme:light){:root:not([data-theme="dark"]) .tracks a.on .tt{color:#141414}}:root[data-theme="light"] .tracks a.on .tt{color:#141414}
+@media(prefers-color-scheme:dark){:root:not([data-theme="light"]) .tracks a.on .tt{color:#2e2e2e}}:root[data-theme="dark"] .tracks a.on .tt{color:#2e2e2e}
+@media(prefers-color-scheme:light){:root:not([data-theme="dark"]) :is(.dial-list,.readmeta) .fq{color:#ba3816}}:root[data-theme="light"] :is(.dial-list,.readmeta) .fq{color:#ba3816}
+@media(prefers-color-scheme:light){:root:not([data-theme="dark"]) .short strong{color:#c83c17}}:root[data-theme="light"] .short strong{color:#c83c17}
+@media(prefers-color-scheme:light){:root:not([data-theme="dark"]) sup a{color:#ba3816}}:root[data-theme="light"] sup a{color:#ba3816}
+@media(prefers-color-scheme:light){:root:not([data-theme="dark"]) .nx span{color:#c83c17}}:root[data-theme="light"] .nx span{color:#c83c17}
+:root .tracks a.on .tt,:root .on>.tt{color:#1a0d05}
+@media(prefers-color-scheme:light){:root:not([data-theme="dark"]) .pn a span{color:#b8330d}}:root[data-theme="light"] .pn a span{color:#b8330d}
